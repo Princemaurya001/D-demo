@@ -1,2 +1,2 @@
 # D-demo
-This is Demo git &amp; github class
+This is Demo git &amp; github class.
